@@ -1,0 +1,233 @@
+.main{
+    min-height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    padding-top: 30px;
+    padding-bottom: 100px;
+}
+
+/* COMPLETE */
+.complete_btn{
+    width: 300px;
+
+    color: whitesmoke;
+    font-size: 17px;
+    font-family: Rubik;
+
+    background: rgba(173, 0, 0, 0.322);
+
+    border: 1px solid rgba(255, 0, 0, 0.397);
+    border-radius: 5px;
+
+    padding: 10px 5px;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+
+/* SEACTION THEMA */
+.thema{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    width: 60%;
+}
+
+.thema h2{
+    color: whitesmoke;
+    font-family: Rubik;
+}
+
+/* SECTION DESCRIPTION */
+.description{
+    width: 60%;
+}
+
+/* SEACTON QUESTION */
+.questions{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    width: 60%;
+}
+
+.questions h2{
+    color: whitesmoke;
+    font-family: Rubik;
+}
+
+.add_btn{
+    display: flex;
+    align-self: center;
+    justify-content: center;
+
+    border: none;
+    border: 2px solid #22c55e;
+
+    width: 175px;
+
+    font-size: 16px;
+
+    padding: 7px 10px;
+
+    /* background: #22c55e; */
+    background: #22c55e27;
+    color: #22c55e;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-family: Rubik;
+
+    cursor: pointer;
+
+    transition: border 0.3s ease, color 0.3s ease;
+}
+
+/* ADD QUESTION */
+
+.add_btn:hover{
+    border: 2px solid #16a34a;
+    color: #16a34a;
+}
+
+.add_question_mw{
+    position: fixed;
+    top: 0px;
+    left: 0px;
+
+    width: 100%;
+    height: 100dvh;
+
+    background: rgba(0,0,0, 70%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* LOADING */
+.loading_screen{
+    width: 100%;
+    min-height: 100dvh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loading_card{
+    width: min(500px, 92%);
+
+    padding: 28px;
+
+    border-radius: 24px;
+
+    background: rgba(20,20,28,.92);
+
+    border: 1px solid rgba(255,255,255,.06);
+
+    backdrop-filter: blur(14px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.spinner{
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    border: 3px solid rgba(255,255,255,.08);
+    border-top-color: #a855f7;
+
+    animation: spin .8s linear infinite;
+}
+
+.loading_card h2{
+    margin: 0;
+
+    font-family: Rubik;
+    font-size: 22px;
+    font-weight: 500;
+
+    color: whitesmoke;
+}
+
+.loading_card p{
+    margin: 0;
+
+    font-family: Rubik;
+    font-size: 15px;
+
+    color: rgba(255,255,255,.6);
+}
+
+.skeleton_group{
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin-top: 10px;
+}
+
+.skeleton{
+    width: 100%;
+    height: 58px;
+
+    border-radius: 14px;
+
+    background: linear-gradient(
+        90deg,
+        rgba(255,255,255,.03),
+        rgba(255,255,255,.07),
+        rgba(255,255,255,.03)
+    );
+
+    background-size: 200% 100%;
+
+    animation: shimmer 1.5s infinite;
+}
+
+@keyframes spin{
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes shimmer{
+    0%{
+        background-position: 200% 0;
+    }
+
+    100%{
+        background-position: -200% 0;
+    }
+}
+
+@media(max-width:888px){
+    .thema{
+        width: 95%;
+    }
+    .description{
+        width: 95%;
+    }
+    .questions{
+        width: 95%;
+    }
+    .complete_btn{
+        width: 95%;
+    }
+}

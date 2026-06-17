@@ -1,0 +1,150 @@
+.main{
+    width: auto;
+
+    display: flex;
+    flex-direction: row;
+    align-self: self-start;
+    align-items: center;
+    gap: 20px;
+
+    background: #F4F5FB;
+
+    border-radius: 10px;
+
+    padding: 40px 60px;
+}
+
+/* TEXT SECTION */
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.text h1{
+    color: black;
+    font-family: Rubik;
+}
+
+.text h3{
+    max-width: 600px;
+
+    color: gray;
+}
+
+.start_button{
+    width: 200px;
+
+    background: rgba(37, 99, 235, 0.88);
+
+    border: none;
+    border-radius: 7px;
+
+    color: whitesmoke;
+    font-size: 18px;
+    font-family: Rubik;
+
+    padding: 10px 20px;
+
+    cursor: pointer;
+}
+
+/* MODAL WINDOW */
+.modal_window{
+    width: 30%;
+    justify-self: center;
+
+    background: whitesmoke;
+
+    box-shadow: 0 0 15px rgba(0,0,0, 0.50);
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal_window h2{
+    color: black;
+    font-family: Rubik;
+}
+
+.modal_window p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    color: gray;
+    font-family: Rubik;
+}
+
+.modal_window .title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal_window .title button{
+    border: none;
+
+    background: transparent;
+
+    font-family: Rubik;
+    color: black;
+    font-size: 24px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.modal_window_btns{
+    width: fit-content;
+
+    display: flex;
+    flex-direction: row;
+    align-self: center;
+    gap: 10px;
+}
+
+.modal_window_btns button{
+    border: none;
+    border-radius: 6px;
+
+    padding: 10px 20px;
+
+    color: whitesmoke;
+    font-family: Rubik;
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+.modal_window_btns .continue{
+    background: rgba(37, 99, 235, 0.88);
+}
+
+.modal_window_btns .new{
+    background: rgba(235, 37, 37, 0.88);
+}
+
+/* RESPONSIVE */
+@media(max-width: 888px){
+    .main{
+        padding: 30px;
+        justify-content: center;
+    }
+    .main h1{
+        text-align: center;
+
+        font-size: 28px;
+    }
+    .icon{
+        display: none;
+    }
+    .modal_window{
+        width: 90%;
+    }
+}

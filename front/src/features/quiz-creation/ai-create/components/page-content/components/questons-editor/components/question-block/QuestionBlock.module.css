@@ -1,0 +1,109 @@
+.main{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    padding: 20px;
+
+    border-radius: 10px;
+    border: 1px solid #46286b;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+
+    background: #2d1a45;
+
+    color: whitesmoke;
+    font-family: Rubik;
+
+    transition: border 0.3s ease, background 0.3s ease;
+}
+
+.sec{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.main:hover{
+    border: 1px solid #7633c7;
+
+
+    background: #331e4e;
+}
+
+.select{
+    background: #47296b;
+
+    border: 1px solid #7300ff;
+}
+
+/* QUESTION TEXT */
+.question_text{
+    font-size: 17px;
+    color: whitesmoke;
+    font-family: Rubik;
+}
+
+/* COMPLEXITY */
+.complexity{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.complexity label{
+    font-size: 12px;
+    color: rgba(245, 245, 245, 0.527);
+}
+
+/*  */
+.easy{
+    padding: 5px 10px;
+    background: green;
+
+    font-size: 12px;
+
+    border-radius: 5px;
+}
+
+.middle{
+    padding: 5px 10px;
+    background: orange;
+
+    font-size: 12px;
+
+    border-radius: 5px;
+}
+
+.hard{
+    padding: 5px 10px;
+    background: red;
+
+    font-size: 12px;
+
+    border-radius: 5px;
+}
+
+/* EDIT BUTTON */
+.main button{
+    border: 2px solid #6e479e;
+    border-radius: 5px;
+
+    color: #6e479e;
+
+    background: transparent;
+    height: 30px;
+
+    cursor: pointer;
+
+    font-family: Rubik;
+
+    transition: border 0.3s ease, color 0.3s ease;
+}
+
+.main button:hover{
+    border: 2px solid #864fc9;
+
+    color: #864fc9;
+}

@@ -1,0 +1,57 @@
+.main{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    padding: 20px;
+
+    border-radius: 10px;
+    border: 1px solid #46286b;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+
+    background: #2d1a45;
+
+    color: whitesmoke;
+    font-family: Rubik;
+}
+
+.main:hover{
+    border: 1px solid #7633c7;
+
+    background: #331e4e;
+}
+
+.main section{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* EDIT BUTTON */
+.main button{
+    border: 2px solid #6e479e;
+    border-radius: 5px;
+
+    color: #6e479e;
+
+    background: transparent;
+    height: 30px;
+
+    cursor: pointer;
+
+    font-family: Rubik;
+
+    transition: border 0.3s ease, color 0.3s ease;
+}
+
+.main button:hover{
+    border: 2px solid #864fc9;
+
+    color: #864fc9;
+}
+
+.title{
+    color: rgba(245, 245, 245, 0.562);
+    font-size: 12px;
+}

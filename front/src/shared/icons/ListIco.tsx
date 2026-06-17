@@ -1,0 +1,62 @@
+export default function ListIco() {
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+      <rect
+        x="4"
+        y="5"
+        width="3"
+        height="3"
+        rx="1"
+        stroke="currentColor"
+        strokeWidth="1.5"
+      />
+      <line
+        x1="9"
+        y1="6.5"
+        x2="20"
+        y2="6.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+
+      <rect
+        x="4"
+        y="10.5"
+        width="3"
+        height="3"
+        rx="1"
+        stroke="currentColor"
+        strokeWidth="1.5"
+      />
+      <line
+        x1="9"
+        y1="12"
+        x2="20"
+        y2="12"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+
+      <rect
+        x="4"
+        y="16"
+        width="3"
+        height="3"
+        rx="1"
+        stroke="currentColor"
+        strokeWidth="1.5"
+      />
+      <line
+        x1="9"
+        y1="17.5"
+        x2="20"
+        y2="17.5"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}

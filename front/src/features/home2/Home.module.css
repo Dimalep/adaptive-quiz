@@ -1,0 +1,142 @@
+.page {
+    /* min-height: 100dvh; */
+    color: rgba(226, 232, 240, 0.96);
+    /* background: linear-gradient(180deg, #070b14 0%, #0a1020 60%, #070b14 100%); */
+}
+
+.container {
+    width: min(1240px, calc(100% - 32px));
+
+    padding: 40px 0px;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+/* TEXT */
+.text_section {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    text-align: center;
+    padding: 50px 20px;
+    gap: 12px;
+
+    background: radial-gradient(
+        circle at top,
+        rgba(120, 120, 255, 0.02),
+        transparent 60%
+    );
+}
+
+/* Основной заголовок */
+.title {
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin: 0;
+
+    background: linear-gradient(90deg, #6c63ff, #9b8cff);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Подзаголовок */
+.subtitle {
+    font-size: 20px;
+    font-weight: 500;
+    color: #cfcfcf;
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* Описание */
+.description {
+    font-size: 16px;
+    color: #a9a9a9;
+    max-width: 520px;
+    line-height: 1.6;
+    margin-top: 6px;
+}
+
+.connect_section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+}
+
+.sectionHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 0 2px;
+}
+
+.sectionHeader h2 {
+    margin: 0;
+    font-size: 16px;
+    letter-spacing: 0.2px;
+    color: rgba(226, 232, 240, 0.82);
+    font-weight: 600;
+}
+
+.sectionHeader p {
+    margin: 0;
+    font-size: 13px;
+    color: rgba(226, 232, 240, 0.62);
+}
+
+/* SECATION CREATE */
+.creation_section{
+    min-height: 80dvh;
+
+    padding: 40px 0px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+
+    width: 100%;
+}
+
+
+/* FOOTER */
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 60px 0px ;
+
+    border-top: 1px solid rgba(211, 211, 211, 0.24);
+
+    color: gray;
+}
+
+
+@media (max-width: 640px) {
+    .container {
+        width: min(1040px, calc(100% - 24px));
+        padding: 18px 0 54px;
+        gap: 18px;
+    }
+
+    .hero {
+        padding-bottom: 4px;
+    }
+}

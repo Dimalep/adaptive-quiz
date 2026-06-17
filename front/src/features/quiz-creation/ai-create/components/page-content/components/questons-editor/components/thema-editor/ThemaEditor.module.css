@@ -1,0 +1,100 @@
+/* EditorMenu.module.css */
+.main {
+  width: min(520px, 92%);
+
+  padding: 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+
+  background: rgba(20, 20, 28, 0.92);
+  backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(255, 255, 255, 0.03);
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  z-index: 100;
+}
+
+.main section:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.main h4 {
+  margin: 0;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  color: #ffffff;
+}
+
+.main h4:last-child {
+  color: #9f9fa9;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.main h4:last-child:hover {
+  color: #ffffff;
+}
+
+.main p {
+  margin: 0;
+
+  font-size: 14px;
+  line-height: 1.5;
+
+  color: #9f9fa9;
+}
+
+.main button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #7c3aed;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.main button:hover {
+  background: #6d28d9;
+}
+
+.main section:last-child {
+  display: flex;
+  gap: 10px;
+}
+
+.main section:last-child button {
+  flex: 1;
+}
+
+
+@media (max-width: 700px) {
+  .main {
+    bottom: 14px;
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .main section:last-child {
+    flex-direction: column;
+  }
+}

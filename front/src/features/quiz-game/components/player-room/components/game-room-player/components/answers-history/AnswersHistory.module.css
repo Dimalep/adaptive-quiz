@@ -1,0 +1,132 @@
+/* AnswersHistory.module.css */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+
+    z-index: 1000;
+}
+
+.main {
+    width: min(700px, 100%);
+    max-height: 85vh;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 24px;
+
+    border-radius: 18px;
+
+    background: white;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title {
+    margin: 0;
+
+    color: #111;
+
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.close {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 10px;
+
+    background: rgba(0, 0, 0, 0.04);
+
+    color: rgba(0, 0, 0, 0.7);
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.15s ease;
+}
+
+.close:hover {
+    background: rgba(0, 0, 0, 0.08);
+}
+
+.close:active {
+    transform: scale(0.96);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    overflow-y: auto;
+
+    padding-right: 4px;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding: 16px;
+
+    border-radius: 12px;
+
+    background: rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.question {
+    color: #111;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    line-height: 1.5;
+}
+
+.answer {
+    color: rgba(0, 0, 0, 0.62);
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+.empty {
+    padding: 40px 0;
+
+    text-align: center;
+
+    color: rgba(0, 0, 0, 0.5);
+
+    font-size: 14px;
+}

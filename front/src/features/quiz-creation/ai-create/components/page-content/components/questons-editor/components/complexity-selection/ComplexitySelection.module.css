@@ -1,0 +1,66 @@
+/* COMPLEXITY */
+.complexity_block{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.complexity_block label{
+    color: rgba(245, 245, 245, 0.527);
+    font-size: 12px;
+}
+
+.complexity{
+    width:  100%;
+
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    
+    border-radius: 5px;
+}
+
+.complexity_btn{
+    width: 100%;
+
+    padding: 10px 15px;
+
+    color: whitesmoke;
+
+    background: transparent;
+
+    border: none;
+    border-radius: 3px;
+
+    cursor: pointer;
+
+    transition: background 0.3s ease, filter 0.3s ease, border 0.3s ease;
+}
+
+
+/*  */
+.selected_easy{
+    background: green;
+}
+
+.select_border_easy{
+    border: 1px solid green;
+}
+
+/*  */
+.selected_middle{
+    background: orange;
+}
+
+.select_border_middle{
+   border: 1px solid orange;
+}
+
+/*  */
+.selected_hard{
+    background: red;
+}
+
+.select_border_hard{
+    border: 1px solid red;
+}

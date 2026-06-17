@@ -1,0 +1,60 @@
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgb(17, 80, 60);
+    
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+
+    transition: filter 0.3s ease;
+}
+
+.main:hover{
+    filter: brightness(1.1);
+}
+
+.right label{
+    color: rgb(216, 216, 216);
+
+    font-family: Rubik;
+    font-size: 16px;
+}
+
+.right{
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.me{
+    background-color: rgba(20, 95, 39, 0.678);
+}
+
+.ico {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    font-family: Rubik;
+    font-weight: 600;
+    font-size: 16px;
+
+    color: white;
+
+    background: linear-gradient(135deg, #22c55e, #15803d);
+
+    transition: all 0.2s ease;
+}
+
+.i{
+    color: rgba(245, 245, 245, 0.445);
+}

@@ -1,0 +1,79 @@
+.main{
+    display: flex;
+    flex-direction: row;
+    align-self: center;
+    justify-content: center;
+    gap: 5px;
+
+    padding: 5px;
+
+    border-radius: 5px;
+
+    background-color: rgb(17, 80, 60);
+}
+
+.main button{
+    font-size: 16px;
+    font-family: Rubik;
+    font-weight: 400;
+
+    color: white;
+
+    padding: 7px 25px;
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+.launch{
+    width: 100%;
+
+    background-color: rgb(28, 131, 71);
+}
+
+.launch:hover{
+    background-color: rgb(18, 168, 81);
+}
+
+.complete{
+    width: 100%;
+
+    background: transparent;
+}
+ 
+.complete:hover{
+    background-color: rgba(255, 0, 0, 0.295);
+}
+
+.complete_launched{
+    font-size: 16px;
+    font-family: Rubik;
+    font-weight: 400;
+
+    border: none;
+
+    color: white;
+
+    padding: 7px 25px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: rgba(179, 0, 0, 0.61);
+
+    transition: background-color 0.3s ease;
+}
+
+.complete_launched:hover{
+    background-color: rgba(255, 0, 0, 0.61);
+}
+
+@media(max-width: 778px){
+    .main{
+        width: 95%;
+    }
+}

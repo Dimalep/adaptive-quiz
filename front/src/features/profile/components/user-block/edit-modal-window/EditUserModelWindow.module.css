@@ -1,0 +1,180 @@
+.overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 1000;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    width: 550px;
+
+    padding: 25px;
+
+    background: #0B1E2D;
+
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    border-radius: 10px;
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    font-size: 19px;
+    font-family: Rubik;
+}
+
+.title div{
+    padding: 2px 5px;
+
+    cursor: pointer;
+
+    transition: color 0.3s ease;
+}
+
+.title div:hover{
+    color: blue;
+}
+
+.error{
+    display: flex;
+    align-self: center;
+
+    padding: 10px;
+
+    background-color: rgba(131, 0, 0, 0.301);
+
+    border: 1px solid rgba(255, 0, 0, 0.438);
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-family: Rubik;
+}
+
+.close_btn{
+    cursor: pointer;
+}
+
+/* CONTENT */
+.content{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.content form{
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn{
+    border: none;
+    border-radius: 3px;
+
+    font-family: Rubik;
+    font-size: 16px;
+
+    padding: 7px 5px;
+
+    cursor: pointer;
+
+    background: #3B82F6;
+    color: whitesmoke;
+
+    transition: background 0.3s ease;
+}
+
+.btn:hover{
+    background: #0062ff;
+}
+
+.passwordWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 12px;
+    padding: 10px 12px;
+
+    background: #0062ff1e;
+    border: 1px solid rgba(0, 98, 255, 0.25);
+    border-radius: 8px;
+
+    transition: all 0.2s ease;
+}
+
+.passwordWrapper:hover {
+    background: rgba(0, 98, 255, 0.12);
+    border-color: rgba(0, 98, 255, 0.4);
+}
+
+.passwordWrapper label {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+    cursor: default;
+}
+
+.passwordWrapper button {
+    padding: 5px 15px;
+}
+
+.edit_field{
+    padding: 10px 15px;
+
+    outline: none;
+    background: transparent;
+
+    border: 1px solid rgba(240, 248, 255, 0.24);
+    border-radius: 5px;
+
+    color: whitesmoke;
+    font-family: Rubik;
+    font-size: 16px;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top: 2px solid white;
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media(max-width: 888px){
+    .main{
+        width: 350px;
+    }
+    .content{
+        flex-direction: column;
+    }
+}

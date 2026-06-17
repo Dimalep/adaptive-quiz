@@ -1,0 +1,197 @@
+.main{
+    width: min(520px, 92%);
+
+    padding: 18px;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+
+    background: rgba(20, 20, 28, 0.92);
+    backdrop-filter: blur(14px);
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.35),
+        0 0 0 1px rgba(255, 255, 255, 0.03);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    z-index: 100;
+}
+
+.title{
+    color: whitesmoke;
+}
+
+.title button{
+    border: none;
+    
+    background: transparent;
+    
+    color: red;
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+.answers_block{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.answers_title{
+    color: rgba(245, 245, 245, 0.452);
+    font-family: Rubik;
+
+    font-size: 12px;
+}
+
+.answers{
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.answers label{
+    color: rgba(255, 255, 255, 0.39);
+    font-size: 14px;
+}
+
+.answer{
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.title_descktop{
+    display: flex;
+}
+
+.correct{
+    padding: 5px;
+    cursor: pointer;
+}
+
+.correct:hover{
+    background: rgba(245, 245, 245, 0.123);
+}
+
+
+.quantity_answers_selection{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+/* quantity_answers_selection */
+.quantity_answers_selection button {
+    padding: 6px 12px;
+
+    border: 1px solid #46286b8a;
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+/* выбран */
+.quantity_answers_selection_select {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+/* не выбран */
+.quantity_answers_selection_not_select {
+    background: transparent;
+    color: #aaa;
+}
+
+/* hover */
+.quantity_answers_selection button:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.sec{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.sec button{
+    background: transparent;
+
+    border: none;
+
+    color: whitesmoke;
+    font-family: Rubik;
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+/* BUTTONS */
+.btns{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.apply_btn{
+    flex: 1;
+
+    margin-top: 10px;
+
+    padding: 7px 15px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #7c3aed;
+
+    color: whitesmoke;
+    font-size: 15px;
+    font-family: Rubik;
+
+    cursor: pointer;
+}
+
+
+.delete_btn{
+    display: flex;
+    align-self: center;
+
+    width: fit-content;
+
+    margin-top: 10px;
+
+    padding: 7px 15px;
+
+    border: 1px solid rgba(255, 0, 0, 0.301);
+    border-radius: 5px;
+
+    background: rgba(255, 0, 0, 0.068);
+
+    color: whitesmoke;
+    font-size: 15px;
+    font-family: Rubik;
+
+    cursor: pointer;
+}
+
+
+@media(max-width: 888px){
+    .title_mobile{
+        display: flex;
+    }
+    .title_descktop{
+        display: none;
+    }
+}

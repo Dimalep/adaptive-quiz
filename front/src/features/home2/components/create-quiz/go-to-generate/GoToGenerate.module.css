@@ -1,0 +1,284 @@
+/* .main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    padding: 30px 20px;
+
+    background: whitesmoke;
+}
+
+.left {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.ico {
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 5px;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    background: rgba(15, 23, 42, 0.44);
+}
+
+.text h2 {
+    margin: 0;
+    font-size: 16px;
+    letter-spacing: 0.2px;
+    color: rgba(226, 232, 240, 0.92);
+}
+
+.text h4 {
+    margin: 4px 0 0;
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(226, 232, 240, 0.62);
+}
+
+
+.main button {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 14px;
+    cursor: pointer;
+
+    border-radius: 10px;
+    border: 1px solid rgba(37, 99, 235, 0.18);
+
+    background: rgba(37, 99, 235, 0.88);
+    color: rgba(255, 255, 255, 0.96);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+
+    box-shadow: 0 10px 20px rgba(29, 78, 216, 0.14);
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.main button:hover {
+    background: rgba(37, 99, 235, 0.94);
+    box-shadow: 0 14px 26px rgba(29, 78, 216, 0.16);
+}
+
+
+.modal_window{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    font-family: Rubik;
+    color: black;
+}
+
+
+.modal_window h3{
+    font-size: 24px;
+}
+
+
+.modal_window p{
+    font-size: 14px;
+}
+
+.modal_window_btns{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.modal_window_btns button{
+    width: 100%;
+
+    padding: 7px 15px;
+
+    cursor: pointer;
+
+    transition: background 0.3s ease;
+}
+
+.new{
+    background: #D1D5DB;
+
+    border: none;
+    border-radius: 5px;
+
+    color: #374151;
+}
+
+.new:hover{
+    background: #ebedf0;
+}
+
+.continue{
+    background: #3B82F6;
+
+    border: none;
+    border-radius: 5px;
+
+    color: whitesmoke;
+}
+
+.continue:hover{
+    background: #67a1ff;
+}
+
+@media(max-width: 888px){
+    .modal_window_btns{
+        flex-direction: column;
+    }
+} */
+
+.main{
+    width: auto;
+
+    display: flex;
+    flex-direction: row;
+    align-self: self-end;
+    align-items: center;
+    gap: 20px;
+
+    background: #F4F5FB;
+
+    border-radius: 10px;
+
+    padding: 40px 60px;
+}
+
+/* TEXT SECTION */
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.text h1{
+    color: black;
+    font-family: Rubik;
+}
+
+.text h3{
+    max-width: 600px;
+
+    color: gray;
+}
+
+.start_button{
+    width: 200px;
+
+    background: rgba(37, 99, 235, 0.88);
+
+    border: none;
+    border-radius: 7px;
+
+    color: whitesmoke;
+    font-size: 18px;
+    font-family: Rubik;
+
+    padding: 10px 20px;
+
+    cursor: pointer;
+}
+
+/* MODAL WINDOW */
+.modal_window{
+    width: 30%;
+    justify-self: center;
+
+    background: whitesmoke;
+
+    box-shadow: 0 0 15px rgba(0,0,0, 0.50);
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.modal_window h2{
+    color: black;
+    font-family: Rubik;
+}
+
+.modal_window p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    color: gray;
+    font-family: Rubik;
+}
+
+.modal_window .title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal_window .title button{
+    border: none;
+
+    background: transparent;
+
+    font-family: Rubik;
+    color: black;
+    font-size: 24px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.modal_window_btns{
+    width: fit-content;
+
+    display: flex;
+    flex-direction: row;
+    align-self: center;
+    gap: 10px;
+}
+
+.modal_window_btns button{
+    border: none;
+    border-radius: 6px;
+
+    padding: 10px 20px;
+
+    color: whitesmoke;
+    font-family: Rubik;
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+.modal_window_btns .continue{
+    background: rgba(37, 99, 235, 0.88);
+}
+
+.modal_window_btns .new{
+    background: rgba(235, 37, 37, 0.88);
+}
+
+/* RESPONSIVE */
+@media(max-width: 888px){
+    .main{
+        padding: 30px;
+        justify-content: center;
+    }
+    .main h1{
+        text-align: center;
+
+        font-size: 28px;
+    }
+    .icon{
+        display: none;
+    }
+    .modal_window{
+        width: 90%;
+    }
+}

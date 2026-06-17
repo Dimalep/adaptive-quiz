@@ -1,0 +1,127 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    min-height: 100vh;
+    background: #1a0f2e;
+
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+    font-family: Rubik;
+}   
+
+/* SUCCESS MESSAGE */
+.success_message{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    width: 100%;
+
+    border: 1px solid green;
+    border-radius: 5px;
+
+    background: rgba(0, 128, 0, 0.205);
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+
+    padding: 20px;
+}
+
+.message{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+}
+
+.link_to_profile{
+    text-decoration: underline;
+
+    color: rgba(245, 245, 245, 0.705);
+
+    cursor: pointer;
+}
+
+.link_to_profile:hover{
+    color: rgb(161, 161, 255);
+}
+
+/* TITLE */
+.title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    color: rgba(245, 245, 245, 0.705);
+}
+
+.title p{
+    font-size: 14px;
+}
+
+.start_btn{
+    width: 250px;
+
+    padding: 10px 15px;
+
+    color: whitesmoke;
+    font-size: 16px;
+    font-family: Rubik;
+
+    background: linear-gradient(90deg, #7B61FF 0%, #8c00ff 100%);
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition: background 0.4s ease;
+}
+
+.start_btn:hover{
+    background: linear-gradient(90deg, #876fff 0%, #9a1fff 100%);
+}
+
+
+.nav label{
+    cursor: pointer;
+} 
+
+.buttons{
+    display: flex;
+    gap: 10px;
+}
+
+.buttons button{
+    padding: 7px 23px;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 15px;
+} 
+
+/* REG */
+.reg_for_save_quiz{
+    color: rgba(245, 245, 245, 0.705);
+
+    cursor: pointer;
+
+    text-decoration: underline;
+}
+
+@media(max-width: 880px){
+    .nav{
+        width: 97%;
+    }
+    .success_message{
+        width: 97%;
+    }
+}

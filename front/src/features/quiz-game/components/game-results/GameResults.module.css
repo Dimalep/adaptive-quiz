@@ -1,0 +1,150 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    padding-top: 20px;
+    min-height: 100vh;
+
+    /* background-color: rgb(9, 59, 43); */
+    background: linear-gradient(135deg, #093b2b, #0f5c45);
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    width: 45%;
+}
+
+.gotomain{
+    display: flex;
+    justify-content: center;
+    align-self: center;
+
+    width: 200px;
+
+    border: none;
+    border-radius: 11px;
+
+    font-size: 16px;
+
+    padding: 10px 15px;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0px 2px 2px rgba(0,0,0, 0.14);
+}
+
+.gotomain:hover{
+    transform: scale(1.03);
+}
+
+.avg_info{
+    display: flex;
+
+    border: none;
+    border-radius: 15px;
+
+    background-color: #17664f;
+    box-shadow: 0px 2px 2px rgba(0,0,0, 0.14);
+
+    padding: 20px;
+}
+
+/* MESSAGE DIV */
+.message_div{
+    display: flex;
+    align-self: center;
+
+    border: 1px solid green;
+    border-radius: 5px;
+
+    padding: 10px 20px;
+
+    background: rgba(0, 128, 0, 0.185);
+}
+
+.message_div label{
+    font-size: 14px;
+    font-family: Rubik;
+    color: rgba(245, 245, 245, 0.801);
+}
+
+.link {
+  color: #22c55e;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: 0.2s;
+}
+
+.link:hover {
+  color: #4ade80;
+}
+
+/* DESCRIPTION */
+.description_div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    background-color: #125341;
+
+    border-radius: 5px;
+
+    padding: 15px 10px;
+}
+
+.description{
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    background: #0e3d2f;
+
+    padding: 5px 15px;
+
+    border-radius: 5px;
+    border: 1px solid #15614a;
+}
+
+.description span{
+    color: rgba(245, 245, 245, 0.39);
+    font-size: 12px;
+    font-family: Rubik;
+    font-weight: 300;
+}
+
+.description label{
+    color: rgba(245, 245, 245, 0.849);
+    font-size: 16px;
+    font-family: Rubik;
+    font-weight: 300;
+}
+
+/* DATE */
+.date{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+/* STATISTIC */
+.quantity_avg{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+@media(max-width: 888px){
+    .content{   
+        width: 95%;
+    }
+    .date{
+        flex-direction: column;
+    }
+}

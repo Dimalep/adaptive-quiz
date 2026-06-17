@@ -1,0 +1,150 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+}
+
+/* MAIN */
+.main {
+    width: 30%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    background: #ffffff;
+    padding: 25px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* TITLE */
+.title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #222;
+    font-family: Rubik, sans-serif;
+}
+
+.title h3:last-child {
+    cursor: pointer;
+    opacity: 0.6;
+    transition: 0.2s;
+}
+
+.title h3:last-child:hover {
+    opacity: 1;
+}
+
+/* CONTENT */
+.content {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.content button:hover {
+    background: #e0e3e7;
+}
+
+.select_mode{
+    display: flex;
+    flex-direction: row;
+    align-self: center;
+}
+
+.select_mode {
+    display: flex;
+    gap: 15px;
+}
+
+/* ОБЩИЕ СТИЛИ КНОПОК */
+.select_mode button {
+    padding: 8px 12px;
+
+    background: transparent;
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 14px;
+    color: #666;
+
+    position: relative;
+}
+
+/* НЕАКТИВНАЯ */
+.select_inactive {
+    color: #888;
+}
+
+/* АКТИВНАЯ */
+.select_active {
+    color: #000;
+}
+
+/* КРАСИВАЯ ЛИНИЯ СНИЗУ */
+.select_active::after {
+    content: "";
+    position: absolute;
+
+    left: 0;
+    bottom: -4px;
+
+    width: 100%;
+    height: 2px;
+
+    background: #4c6ef5;
+    border-radius: 2px;
+}
+
+/* ACTIVE BUTTON (можешь добавить класс) */
+.active {
+    background: #4c6ef5;
+    color: white;
+}
+
+/* LINKS */
+.content label {
+    margin-top: 10px;
+
+    font-size: 13px;
+    color: #4c6ef5;
+    font-family: Rubik;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-self: center;
+
+    transition: 0.2s;
+}
+
+.content label:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE */
+@media (max-width: 888px) {
+    .main {
+        width: 95%;
+        padding: 20px;
+    }
+}

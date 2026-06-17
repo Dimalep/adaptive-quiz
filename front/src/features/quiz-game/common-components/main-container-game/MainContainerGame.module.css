@@ -1,0 +1,55 @@
+.main{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.25);
+
+    border-radius: 11px;
+    border: 1px solid rgb(19, 88, 67);
+
+    transition: border 0.3s ease;
+}
+
+.main:hover{
+    border: 1px solid rgb(19, 116, 87);
+}
+
+.title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    cursor: pointer;
+
+    padding: 10px;
+
+    border-radius: 11px 11px 0px 0px;
+    border: 1px solid rgb(19, 88, 67);
+
+    background-color: rgb(17, 80, 60);
+}
+
+.title h3{
+    color: whitesmoke;
+}
+
+.title_close{
+    border-radius: 11px;
+}
+
+.content{
+    display: flex;
+    flex-direction: column; 
+    gap: 10px;
+
+    background-color: rgb(15, 66, 50);
+
+    padding: 20px;
+
+    border-radius: 0px 0px 11px 11px;
+}
+
+@media(max-width: 768px){
+
+}

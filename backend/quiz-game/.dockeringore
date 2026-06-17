@@ -1,0 +1,7 @@
+Dockerfile
+**/Dockerfile
+*.md
+.git
+.idea
+bin
+obj

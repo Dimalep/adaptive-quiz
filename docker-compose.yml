@@ -1,0 +1,72 @@
+services:
+  nginx:
+    build: ./front
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - user-service
+      - quiz-service
+      - game-service
+    volumes:
+      - /etc/letsencrypt:/etc/letsencrypt
+      - ./front/nginx.conf:/etc/nginx/conf.d/default.conf
+
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: qusert
+      POSTGRES_PASSWORD: 123456789
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U qusert"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  game-service:
+    build:
+      context: ./backend/quiz-game
+    environment:
+      ASPNETCORE_URLS: "http://+:8080"
+      ASPNETCORE_ENVIRONMENT: "Production"
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=quiz_game_db;Username=qusert;Password=123456789"
+      Jwt__Key: ${JWT_KEY}
+      Services__QuizApi: "http://quiz-service:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  user-service:
+    build:
+      context: ./backend/user-service2
+    environment:
+      ASPNETCORE_URLS: "http://+:8080"
+      ASPNETCORE_ENVIRONMENT: "Production"
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=quiz_users_db;Username=qusert;Password=123456789"
+      Jwt__Key: ${JWT_KEY}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  quiz-service:
+    build:
+      context: ./backend/quiz-creation-service
+    environment:
+      ASPNETCORE_URLS: "http://+:8080"
+      ASPNETCORE_ENVIRONMENT: "Production"
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=quiz_creation_db;Username=qusert;Password=123456789"
+      Jwt__Key: ${JWT_KEY}
+      QuizGenerator: ${OPENROUTER_API}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  pgdata:

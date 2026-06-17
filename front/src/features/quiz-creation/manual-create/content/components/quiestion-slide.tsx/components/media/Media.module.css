@@ -1,0 +1,25 @@
+.main {
+  padding: 20px;
+  background: #3b265f;
+
+  border: none;
+  border-radius: 15px;
+}
+
+.title{
+  color: white;
+}
+
+.content span{
+     cursor: pointer;
+}
+
+.remove{
+  display: flex;
+  justify-self: end;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgb(206, 42, 42);
+  cursor: pointer;
+}

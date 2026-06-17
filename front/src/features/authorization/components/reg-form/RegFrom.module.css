@@ -1,0 +1,21 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.main button{
+    background: #8B5CF6;
+    color: white;
+}
+.main button:hover{
+    background: #6442b3;
+}
+
+.main input{
+    padding: 5px 10px;
+
+    color: black;
+    font-size: 15px;
+    font-family: Rubik;
+}

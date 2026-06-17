@@ -1,0 +1,134 @@
+.access{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.access_button{
+    background: #FBBF24;
+    color: #111;
+}
+
+.access_status button{
+    padding: 5px 15px;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 16px;
+}
+
+.access_info{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.session_code{
+    padding: 15px 20px;
+
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: rgb(17, 80, 60);
+    box-shadow: 0px 2px 4px rgba(0,0,0, 0.24);
+}
+
+.session_code span{
+    color: rgba(245, 245, 245, 0.356);
+    font-family: Rubik;
+    font-size: 13px;
+}
+
+.qr_code{
+    padding: 20px;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    font-size: 16px;
+    font-family: Rubik;
+    color: whitesmoke;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: rgb(17, 80, 60);
+    box-shadow: 0px 2px 4px rgba(0,0,0, 0.24);
+
+    transition:  background-color 0.3s ease;
+}
+
+.qr_code:hover{
+    background-color: rgb(20, 97, 73);
+
+    cursor: pointer;
+}
+
+.qr{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px;
+
+    background-color: rgb(17, 80, 60);
+
+    border: none;
+    border-radius: 15px;
+}
+
+/* KEY */
+.key{
+    position: relative;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 10px 5px;
+
+    background-color: rgb(14, 70, 52);
+
+    border-radius: 5px;
+    border: 1px solid rgb(22, 92, 70);
+
+    color: whitesmoke;
+}
+
+.key button{
+    position: absolute;
+
+    right: 10px;
+
+    display: flex;
+    align-items: center;
+
+    border: none;
+    background-color: transparent;
+
+    cursor: pointer;
+}
+
+.key button:hover{
+    background-color: rgb(16, 85, 63);
+}
+
+@media(max-width: 888px){
+    .key{
+        justify-content: start;
+
+        padding-left: 35px;
+    }
+}

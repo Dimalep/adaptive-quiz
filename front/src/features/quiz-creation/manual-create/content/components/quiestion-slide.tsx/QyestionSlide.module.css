@@ -1,0 +1,197 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; 
+
+  min-height: 100dvh;
+  width: 40%;
+
+  padding-top: 30px;
+  padding-bottom: 200px;
+}
+
+/* ===== NEW NAV BUTTONS ===== */
+
+.head{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.title{
+  color: white;
+}
+
+.nav_button {
+  padding: 10px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  background: transparent;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+
+  font-family: Rubik;
+  color: whitesmoke;
+  font-size: 16px;
+}
+
+.nav_button:hover {
+  background: #4b2f7a;
+  transform: translateY(-1px);
+}
+
+.nav_button:active {
+  transform: scale(0.98);
+}
+
+/* ===== ACTION BUTTONS ===== */
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px;
+  background: #3b265f;
+  border-radius: 15px;
+}
+
+/* COMPLETE BUTTON */
+.complete_button{
+    padding: 10px;
+    margin-top: 20px;
+
+    color: #8b5cf6;
+    font-size: 16px;
+    font-family: Rubik;
+
+    background: transparent;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+
+    border: 2px solid #8b5cf6;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: border 0.4s ease, color 0.4s ease;
+}
+
+.secondaryButton {
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,0.3);
+  background: transparent;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.secondaryButton:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.buttons button{
+    font-size: 14px;
+    font-family: "Rubik";
+
+    border: none;
+    border-radius: 7px;
+}
+
+.deleteQuestion {
+  padding: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media (max-width: 880px) {
+  .main{
+    width: 95%;
+  }
+  .title{
+    font-size: 25px;
+  }
+  .next_btn{
+    padding: 5px; 
+    width: 100px;
+  }
+}
+
+
+/* Оверлей */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  animation: fadeIn 0.3s ease;
+  z-index: 1000;
+}
+
+/* Контент модалки */
+.modalContent {
+  background-color: #3b265f;
+  padding: 30px;
+  border-radius: 15px;
+  min-width: 300px;
+  max-width: 90%;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: white;
+
+  animation: scaleIn 0.3s ease;
+}
+
+/* Кнопка модалки */
+.modalButton {
+  padding: 10px 15px;
+  background-color: #8b5cf6;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.modalButton:hover {
+  background-color: #7c3aed;
+}
+
+.modalClose {
+  padding: 5px 10px;
+  background: transparent;
+  border: 1px solid white;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  align-self: flex-end;
+}
+
+.modalClose:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

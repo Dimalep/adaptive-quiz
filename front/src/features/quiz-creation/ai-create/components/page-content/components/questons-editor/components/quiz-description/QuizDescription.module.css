@@ -1,0 +1,98 @@
+.main{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    padding: 20px;
+
+    border-radius: 10px;
+    border: 1px solid #46286b;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+
+    background: #2d1a45;
+
+    color: whitesmoke;
+
+    transition: border 0.3s ease;
+}
+
+.main:hover{
+    border: 1px solid #7633c7;
+
+    background: #331e4e;
+}
+
+.main button{
+    border: 2px solid #5c368a;
+    border-radius: 5px;
+
+    color: #5c368a;
+
+    background: transparent;
+    height: 30px;
+
+    cursor: pointer;
+
+    font-family: Rubik;
+
+    transition: border 0.3s ease, color 0.3s ease;
+}
+
+/* CONTENT */
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.select{
+    border-radius: 10px;
+    border: 1px solid #7300ffbe;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.35);
+
+    background: #321d4d
+}
+
+/* EDIT BUTTON */
+.main button{
+    border: 2px solid #6e479e;
+    border-radius: 5px;
+
+    color: #6e479e;
+
+    background: transparent;
+    height: 30px;
+
+    cursor: pointer;
+
+    font-family: Rubik;
+
+    transition: border 0.3s ease, color 0.3s ease;
+}
+
+.main button:hover{
+    border: 2px solid #864fc9;
+
+    color: #864fc9;
+}
+
+/* COMMON */
+.sect{
+    display: flex;
+    flex-direction: column;
+}
+
+.title{
+    color: rgba(245, 245, 245, 0.562);
+    font-size: 12px;
+    font-family: Rubik;
+}
+
+.text{
+    color: rgba(255, 255, 255, 0.795);
+    font-family: Rubik;
+    font-size: 18px;
+}

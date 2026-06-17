@@ -1,0 +1,36 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  /* height: 100%; */
+}
+
+#root {
+  min-height: 100vh;
+}
+
+#root.home-page,
+#root.auth-page {
+  background: linear-gradient(180deg, #070b14 0%, #0a1020 60%, #070b14 100%);
+}
+
+#root.create-page {
+  background: #1a0f2e;
+}
+
+#root.profile-page {
+  background: #0B1E2D;
+}
+
+#root.game-page {
+  background: linear-gradient(180deg, #1f5a3f 0%, #123728 100%);
+}
+
+#root.generate-page {
+  background: linear-gradient(135deg, #1a0f2e 0%, #24123f 50%, #0e0818 100%);
+}
+
+body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
