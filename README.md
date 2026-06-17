@@ -69,23 +69,6 @@ ATS (Adaptive Testing System) — это платформа для создан�
 
 ---
 
-## Структура проекта
-
-production2/
-│
-├── backend/
-│ ├── quiz-creation-service/
-│ │ ├── domains/
-│ │ ├── services/
-│ │ └── presentation/
-│ │
-│ ├── quiz-game/
-│ ├── domains/
-│ ├── services/
-│ └── presentation/
-
----
-
 ## Интерфейс системы
 
 ### Главная страница
